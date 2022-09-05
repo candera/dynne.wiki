@@ -1,1 +1,1 @@
-Welcome to the dynne wiki!
+aboba
